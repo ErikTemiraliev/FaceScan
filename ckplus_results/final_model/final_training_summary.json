@@ -1,0 +1,26 @@
+{
+  "samples": 327,
+  "features_per_sample": 157,
+  "unique_subjects": 118,
+  "class_counts": {
+    "Anger": 45,
+    "Contempt": 18,
+    "Disgust": 59,
+    "Fear": 25,
+    "Happiness": 69,
+    "Sadness": 28,
+    "Surprise": 83
+  },
+  "best_parameters": {
+    "svc__C": 100,
+    "svc__gamma": 0.0005,
+    "svc__kernel": "rbf"
+  },
+  "best_grouped_cv_macro_f1": 0.8289260146483235,
+  "saved_model": "ckplus_results/final_model/final_ckplus_svm_model.joblib",
+  "independent_nested_validation": {
+    "accuracy": 0.8563,
+    "macro_f1": 0.8021,
+    "note": "Previously measured on held-out subjects; do not replace with training score."
+  }
+}

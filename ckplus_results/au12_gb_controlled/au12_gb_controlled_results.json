@@ -1,0 +1,51 @@
+{
+    "experiment": "AU12 controlled Gradient Boosting comparison",
+    "samples": 130,
+    "training_samples": 90,
+    "test_samples": 40,
+    "training_subjects": 68,
+    "test_subjects": 30,
+    "shared_subjects": 0,
+    "features": "Geometric only",
+    "feature_count": 21,
+    "selection_method": "5-fold GroupKFold on training subjects",
+    "selected_configuration": "Original: 150 estimators + Huber",
+    "results": {
+        "Original: 150 estimators + Huber": {
+            "parameters": {
+                "n_estimators": 150,
+                "loss": "huber"
+            },
+            "cv_mae": 1.027472198672052,
+            "test_metrics": {
+                "mae": 1.0543786595877669,
+                "rmse": 1.4825374966446756,
+                "within_one_level_percent": 70.0
+            }
+        },
+        "100 estimators + Huber": {
+            "parameters": {
+                "n_estimators": 100,
+                "loss": "huber"
+            },
+            "cv_mae": 1.0454749735277011,
+            "test_metrics": {
+                "mae": 1.0521086137126683,
+                "rmse": 1.4409617653790106,
+                "within_one_level_percent": 67.5
+            }
+        },
+        "100 estimators + squared error": {
+            "parameters": {
+                "n_estimators": 100,
+                "loss": "squared_error"
+            },
+            "cv_mae": 1.1288035093564832,
+            "test_metrics": {
+                "mae": 1.1161909066407367,
+                "rmse": 1.4893145699579555,
+                "within_one_level_percent": 77.5
+            }
+        }
+    }
+}

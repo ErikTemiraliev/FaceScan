@@ -1,0 +1,19 @@
+NESTED SUBJECT-INDEPENDENT VALIDATION
+Outer folds: 4
+Inner folds: 4
+Samples: 327
+Subjects: 118
+
+Baseline SVM
+Accuracy: 0.8471
+Macro F1: 0.7819
+Mean fold accuracy: 0.8469
+Accuracy standard deviation: 0.0092
+
+Advanced SVM
+Accuracy: 0.8563
+Macro F1: 0.8021
+Mean fold accuracy: 0.8558
+Accuracy standard deviation: 0.0205
+
+Best feature method by macro F1: Advanced SVM

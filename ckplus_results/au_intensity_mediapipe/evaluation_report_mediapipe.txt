@@ -1,0 +1,134 @@
+FaceScan MediaPipe AU Intensity Evaluation
+================================================
+Evaluation: 80/20 subject-level GroupShuffleSplit
+Feature approaches: geometric, coordinates, combined
+
+AU 17
+Samples: 200
+Subjects: 103
+
+Geometric only (21 features)
+Median baseline MAE: 1.3050
+Extra Trees: MAE=1.4395, RMSE=1.7054, Within one level=59.50%
+Random Forest: MAE=1.4529, RMSE=1.7066, Within one level=57.00%
+Gradient Boosting: MAE=1.4093, RMSE=1.7348, Within one level=59.50%
+
+Landmark coordinates only (136 features)
+Median baseline MAE: 1.3050
+Extra Trees: MAE=1.4662, RMSE=1.7381, Within one level=60.50%
+Random Forest: MAE=1.4585, RMSE=1.7146, Within one level=59.00%
+Gradient Boosting: MAE=1.3880, RMSE=1.7436, Within one level=64.00%
+
+Combined (157 features)
+Median baseline MAE: 1.3050
+Extra Trees: MAE=1.4695, RMSE=1.7387, Within one level=60.50%
+Random Forest: MAE=1.4588, RMSE=1.7167, Within one level=59.50%
+Gradient Boosting: MAE=1.4139, RMSE=1.7698, Within one level=60.50%
+
+Selected: Landmark coordinates only + Gradient Boosting
+Selected MAE: 1.3880
+Median baseline MAE: 1.3050
+
+AU 4
+Samples: 191
+Subjects: 93
+
+Geometric only (21 features)
+Median baseline MAE: 0.7120
+Extra Trees: MAE=1.0580, RMSE=1.4358, Within one level=79.58%
+Random Forest: MAE=1.0628, RMSE=1.4550, Within one level=76.96%
+Gradient Boosting: MAE=0.9601, RMSE=1.5050, Within one level=75.39%
+
+Landmark coordinates only (136 features)
+Median baseline MAE: 0.7120
+Extra Trees: MAE=1.1092, RMSE=1.4906, Within one level=76.96%
+Random Forest: MAE=1.1349, RMSE=1.5010, Within one level=72.77%
+Gradient Boosting: MAE=1.0969, RMSE=1.5870, Within one level=71.73%
+
+Combined (157 features)
+Median baseline MAE: 0.7120
+Extra Trees: MAE=1.1057, RMSE=1.4973, Within one level=75.92%
+Random Forest: MAE=1.1132, RMSE=1.5001, Within one level=73.82%
+Gradient Boosting: MAE=1.0133, RMSE=1.5380, Within one level=74.35%
+
+Selected: Geometric only + Gradient Boosting
+Selected MAE: 0.9601
+Median baseline MAE: 0.7120
+
+AU 12
+Samples: 130
+Subjects: 98
+
+Geometric only (21 features)
+Median baseline MAE: 1.0692
+Extra Trees: MAE=1.0298, RMSE=1.3684, Within one level=78.46%
+Random Forest: MAE=1.0216, RMSE=1.3656, Within one level=77.69%
+Gradient Boosting: MAE=1.0412, RMSE=1.4608, Within one level=75.38%
+
+Landmark coordinates only (136 features)
+Median baseline MAE: 1.0692
+Extra Trees: MAE=1.0726, RMSE=1.4161, Within one level=75.38%
+Random Forest: MAE=1.1125, RMSE=1.4029, Within one level=73.08%
+Gradient Boosting: MAE=1.1999, RMSE=1.5970, Within one level=68.46%
+
+Combined (157 features)
+Median baseline MAE: 1.0692
+Extra Trees: MAE=1.0525, RMSE=1.3994, Within one level=76.15%
+Random Forest: MAE=1.0608, RMSE=1.3824, Within one level=76.15%
+Gradient Boosting: MAE=1.1470, RMSE=1.5602, Within one level=71.54%
+
+Selected: Geometric only + Random Forest
+Selected MAE: 1.0216
+Median baseline MAE: 1.0692
+
+AU 9
+Samples: 75
+Subjects: 68
+
+Geometric only (21 features)
+Median baseline MAE: 2.0600
+Extra Trees: MAE=2.1596, RMSE=2.3582, Within one level=24.00%
+Random Forest: MAE=2.1319, RMSE=2.3331, Within one level=25.33%
+Gradient Boosting: MAE=2.0891, RMSE=2.4256, Within one level=34.67%
+
+Landmark coordinates only (136 features)
+Median baseline MAE: 2.0600
+Extra Trees: MAE=2.1223, RMSE=2.3120, Within one level=24.00%
+Random Forest: MAE=2.0941, RMSE=2.2580, Within one level=20.00%
+Gradient Boosting: MAE=2.1192, RMSE=2.4254, Within one level=32.00%
+
+Combined (157 features)
+Median baseline MAE: 2.0600
+Extra Trees: MAE=2.1447, RMSE=2.3394, Within one level=24.00%
+Random Forest: MAE=2.1428, RMSE=2.3068, Within one level=20.00%
+Gradient Boosting: MAE=2.1438, RMSE=2.4301, Within one level=28.00%
+
+Selected: Geometric only + Gradient Boosting
+Selected MAE: 2.0891
+Median baseline MAE: 2.0600
+
+AU 5
+Samples: 102
+Subjects: 80
+
+Geometric only (21 features)
+Median baseline MAE: 1.1667
+Extra Trees: MAE=1.2086, RMSE=1.4711, Within one level=73.53%
+Random Forest: MAE=1.2439, RMSE=1.5233, Within one level=70.59%
+Gradient Boosting: MAE=1.1900, RMSE=1.5317, Within one level=74.51%
+
+Landmark coordinates only (136 features)
+Median baseline MAE: 1.1667
+Extra Trees: MAE=1.2052, RMSE=1.4933, Within one level=71.57%
+Random Forest: MAE=1.2040, RMSE=1.4967, Within one level=73.53%
+Gradient Boosting: MAE=1.1905, RMSE=1.5390, Within one level=74.51%
+
+Combined (157 features)
+Median baseline MAE: 1.1667
+Extra Trees: MAE=1.2078, RMSE=1.4883, Within one level=71.57%
+Random Forest: MAE=1.2128, RMSE=1.5041, Within one level=74.51%
+Gradient Boosting: MAE=1.1710, RMSE=1.5341, Within one level=72.55%
+
+Selected: Combined + Gradient Boosting
+Selected MAE: 1.1710
+Median baseline MAE: 1.1667

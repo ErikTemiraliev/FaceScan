@@ -1,0 +1,127 @@
+{
+    "experiment": "AU12 feature configuration comparison",
+    "random_state": 42,
+    "test_size": 0.3,
+    "training_samples": 90,
+    "test_samples": 40,
+    "training_subjects": 68,
+    "test_subjects": 30,
+    "shared_subjects": 0,
+    "feature_configurations": {
+        "Geometric only": {
+            "start": 136,
+            "end": 157,
+            "number_of_features": 21
+        },
+        "Landmark coordinates only": {
+            "start": 0,
+            "end": 136,
+            "number_of_features": 136
+        },
+        "Combined": {
+            "start": 0,
+            "end": 157,
+            "number_of_features": 157
+        }
+    },
+    "cross_validation_results": {
+        "Geometric only + Gradient Boosting": {
+            "mae": 1.1288035093564832,
+            "rmse": 1.5107151006115453,
+            "within_one_level_percent": 72.22222222222221
+        },
+        "Geometric only + Random Forest": {
+            "mae": 1.0750552069183292,
+            "rmse": 1.4007008196401205,
+            "within_one_level_percent": 77.77777777777779
+        },
+        "Geometric only + Extra Trees": {
+            "mae": 1.0421032172860891,
+            "rmse": 1.3735568938640546,
+            "within_one_level_percent": 82.22222222222221
+        },
+        "Landmark coordinates only + Gradient Boosting": {
+            "mae": 1.1242204445040787,
+            "rmse": 1.4426255673342459,
+            "within_one_level_percent": 73.33333333333333
+        },
+        "Landmark coordinates only + Random Forest": {
+            "mae": 1.1720295841323112,
+            "rmse": 1.4431845818882547,
+            "within_one_level_percent": 74.44444444444444
+        },
+        "Landmark coordinates only + Extra Trees": {
+            "mae": 1.0997704486347584,
+            "rmse": 1.4150962908429818,
+            "within_one_level_percent": 77.77777777777779
+        },
+        "Combined + Gradient Boosting": {
+            "mae": 1.1104536674462746,
+            "rmse": 1.455905747993493,
+            "within_one_level_percent": 71.11111111111111
+        },
+        "Combined + Random Forest": {
+            "mae": 1.1185142655152833,
+            "rmse": 1.4069288475656763,
+            "within_one_level_percent": 78.88888888888889
+        },
+        "Combined + Extra Trees": {
+            "mae": 1.0746570535816837,
+            "rmse": 1.3853034072525838,
+            "within_one_level_percent": 81.11111111111111
+        }
+    },
+    "independent_test_results": {
+        "Geometric only + Gradient Boosting": {
+            "mae": 1.1161909066407367,
+            "rmse": 1.4893145699579555,
+            "within_one_level_percent": 77.5
+        },
+        "Geometric only + Random Forest": {
+            "mae": 1.0942564542401947,
+            "rmse": 1.4063432014721948,
+            "within_one_level_percent": 72.5
+        },
+        "Geometric only + Extra Trees": {
+            "mae": 1.1392309067564936,
+            "rmse": 1.424863238819679,
+            "within_one_level_percent": 70.0
+        },
+        "Landmark coordinates only + Gradient Boosting": {
+            "mae": 1.2172623362534303,
+            "rmse": 1.5390460237217412,
+            "within_one_level_percent": 70.0
+        },
+        "Landmark coordinates only + Random Forest": {
+            "mae": 1.2130589844277964,
+            "rmse": 1.4351376678367085,
+            "within_one_level_percent": 72.5
+        },
+        "Landmark coordinates only + Extra Trees": {
+            "mae": 1.1966576088074243,
+            "rmse": 1.4459557917508645,
+            "within_one_level_percent": 67.5
+        },
+        "Combined + Gradient Boosting": {
+            "mae": 1.1272411830061564,
+            "rmse": 1.4616608846933594,
+            "within_one_level_percent": 75.0
+        },
+        "Combined + Random Forest": {
+            "mae": 1.181976630550773,
+            "rmse": 1.4327828842607127,
+            "within_one_level_percent": 65.0
+        },
+        "Combined + Extra Trees": {
+            "mae": 1.1709196948464002,
+            "rmse": 1.4398956218780192,
+            "within_one_level_percent": 72.5
+        },
+        "Median baseline": {
+            "mae": 1.0,
+            "rmse": 1.7888543819998317,
+            "within_one_level_percent": 67.5
+        }
+    },
+    "selected_configuration": "Geometric only + Extra Trees"
+}

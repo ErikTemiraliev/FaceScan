@@ -1,0 +1,26 @@
+FaceScan - AU12 Independent Evaluation
+================================================
+Split: subject-level GroupShuffleSplit
+Model selection: 5-fold GroupKFold on training subjects only
+Test subjects were not used for model selection.
+
+Total samples: 130
+Total subjects: 98
+Training samples: 90
+Testing samples: 40
+Training subjects: 68
+Testing subjects: 30
+Shared subjects: 0
+
+Selected features: Geometric only
+Selected algorithm: Gradient Boosting
+
+INDEPENDENT TEST
+MAE: 1.0524
+RMSE: 1.4825
+Within one level: 70.00%
+
+MEDIAN BASELINE
+MAE: 1.0000
+RMSE: 1.7889
+Within one level: 67.50%

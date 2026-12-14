@@ -1,0 +1,19 @@
+Baseline accuracy: 0.8659
+Advanced accuracy: 0.8780
+Baseline macro F1: 0.7949
+Advanced macro F1: 0.8238
+Best parameters: {'svc__C': 100, 'svc__gamma': 0.001, 'svc__kernel': 'rbf'}
+
+              precision    recall  f1-score   support
+
+       Anger       0.70      0.64      0.67        11
+    Contempt       0.80      1.00      0.89         4
+     Disgust       0.94      0.94      0.94        17
+        Fear       0.75      0.75      0.75         4
+   Happiness       1.00      0.95      0.97        19
+     Sadness       0.50      0.67      0.57         6
+    Surprise       1.00      0.95      0.98        21
+
+    accuracy                           0.88        82
+   macro avg       0.81      0.84      0.82        82
+weighted avg       0.89      0.88      0.88        82

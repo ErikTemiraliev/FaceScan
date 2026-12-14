@@ -1,0 +1,52 @@
+FACIAL ACTION UNIT INTENSITY EVALUATION
+==================================================
+
+Evaluation method: subject-independent holdout
+Test size: 20% of subjects
+Feature count: 157
+
+AU 17
+------------------------------
+Samples: 200
+Subjects: 103
+Test samples: 39
+MAE: 1.3139
+RMSE: 1.5423
+Within one level: 66.67%
+
+AU 4
+------------------------------
+Samples: 191
+Subjects: 93
+Test samples: 41
+MAE: 0.6904
+RMSE: 0.9387
+Within one level: 92.68%
+
+AU 12
+------------------------------
+Samples: 130
+Subjects: 98
+Test samples: 26
+MAE: 0.7483
+RMSE: 1.0301
+Within one level: 88.46%
+
+AU 9
+------------------------------
+Samples: 75
+Subjects: 68
+Test samples: 14
+MAE: 2.0023
+RMSE: 2.2505
+Within one level: 35.71%
+
+AU 5
+------------------------------
+Samples: 102
+Subjects: 80
+Test samples: 18
+MAE: 1.5368
+RMSE: 1.9371
+Within one level: 61.11%
+

@@ -1,0 +1,387 @@
+{
+    "17": {
+        "samples": 200,
+        "subjects": 103,
+        "test_samples": 200,
+        "cross_validation": "5-fold GroupKFold",
+        "feature_comparison": {
+            "Geometric only": {
+                "feature_count": 21,
+                "median_baseline_mae": 1.305,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.4394702777777777,
+                        "rmse": 1.7054476650592867,
+                        "within_one_level_percent": 59.5
+                    },
+                    "Random Forest": {
+                        "mae": 1.4528535557960558,
+                        "rmse": 1.7065867793139837,
+                        "within_one_level_percent": 56.99999999999999
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.409348235904168,
+                        "rmse": 1.7347810456096782,
+                        "within_one_level_percent": 59.5
+                    }
+                }
+            },
+            "Landmark coordinates only": {
+                "feature_count": 136,
+                "median_baseline_mae": 1.305,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.4661944444444444,
+                        "rmse": 1.7381089118654713,
+                        "within_one_level_percent": 60.5
+                    },
+                    "Random Forest": {
+                        "mae": 1.4584718193843196,
+                        "rmse": 1.7146154260948607,
+                        "within_one_level_percent": 59.0
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.3879793470839519,
+                        "rmse": 1.7436073327713422,
+                        "within_one_level_percent": 64.0
+                    }
+                }
+            },
+            "Combined": {
+                "feature_count": 157,
+                "median_baseline_mae": 1.305,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.4694999999999998,
+                        "rmse": 1.738708281355536,
+                        "within_one_level_percent": 60.5
+                    },
+                    "Random Forest": {
+                        "mae": 1.4587709686147183,
+                        "rmse": 1.7166923209976976,
+                        "within_one_level_percent": 59.5
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.4139107197759173,
+                        "rmse": 1.7698292364872492,
+                        "within_one_level_percent": 60.5
+                    }
+                }
+            }
+        },
+        "best_combination": {
+            "feature_name": "Landmark coordinates only",
+            "algorithm_name": "Gradient Boosting",
+            "mae": 1.3879793470839519,
+            "median_baseline_mae": 1.305
+        }
+    },
+    "4": {
+        "samples": 191,
+        "subjects": 93,
+        "test_samples": 191,
+        "cross_validation": "5-fold GroupKFold",
+        "feature_comparison": {
+            "Geometric only": {
+                "feature_count": 21,
+                "median_baseline_mae": 0.7120418848167539,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.0579508435136706,
+                        "rmse": 1.4358383251591156,
+                        "within_one_level_percent": 79.58115183246073
+                    },
+                    "Random Forest": {
+                        "mae": 1.0628073265691065,
+                        "rmse": 1.4550114079561658,
+                        "within_one_level_percent": 76.96335078534031
+                    },
+                    "Gradient Boosting": {
+                        "mae": 0.960086962317638,
+                        "rmse": 1.5050331756545168,
+                        "within_one_level_percent": 75.39267015706807
+                    }
+                }
+            },
+            "Landmark coordinates only": {
+                "feature_count": 136,
+                "median_baseline_mae": 0.7120418848167539,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.109171029668412,
+                        "rmse": 1.4906304310024405,
+                        "within_one_level_percent": 76.96335078534031
+                    },
+                    "Random Forest": {
+                        "mae": 1.1349453585971911,
+                        "rmse": 1.5009741493923336,
+                        "within_one_level_percent": 72.77486910994764
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.0968605102024076,
+                        "rmse": 1.5870254821796088,
+                        "within_one_level_percent": 71.72774869109948
+                    }
+                }
+            },
+            "Combined": {
+                "feature_count": 157,
+                "median_baseline_mae": 0.7120418848167539,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.1056602675974403,
+                        "rmse": 1.4972912240546001,
+                        "within_one_level_percent": 75.91623036649214
+                    },
+                    "Random Forest": {
+                        "mae": 1.1131995157256938,
+                        "rmse": 1.5000681346151516,
+                        "within_one_level_percent": 73.82198952879581
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.013286410380368,
+                        "rmse": 1.5380265969096798,
+                        "within_one_level_percent": 74.3455497382199
+                    }
+                }
+            }
+        },
+        "best_combination": {
+            "feature_name": "Geometric only",
+            "algorithm_name": "Gradient Boosting",
+            "mae": 0.960086962317638,
+            "median_baseline_mae": 0.7120418848167539
+        }
+    },
+    "12": {
+        "samples": 130,
+        "subjects": 98,
+        "test_samples": 130,
+        "cross_validation": "5-fold GroupKFold",
+        "feature_comparison": {
+            "Geometric only": {
+                "feature_count": 21,
+                "median_baseline_mae": 1.0692307692307692,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.0297713675213676,
+                        "rmse": 1.3683885574584749,
+                        "within_one_level_percent": 78.46153846153847
+                    },
+                    "Random Forest": {
+                        "mae": 1.0216118030118029,
+                        "rmse": 1.3655931027001416,
+                        "within_one_level_percent": 77.6923076923077
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.0411504046923055,
+                        "rmse": 1.460827375413962,
+                        "within_one_level_percent": 75.38461538461539
+                    }
+                }
+            },
+            "Landmark coordinates only": {
+                "feature_count": 136,
+                "median_baseline_mae": 1.0692307692307692,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.0726367521367521,
+                        "rmse": 1.4160574029240722,
+                        "within_one_level_percent": 75.38461538461539
+                    },
+                    "Random Forest": {
+                        "mae": 1.1124648351648354,
+                        "rmse": 1.4029311284164367,
+                        "within_one_level_percent": 73.07692307692307
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.1999158069925469,
+                        "rmse": 1.597000703285558,
+                        "within_one_level_percent": 68.46153846153847
+                    }
+                }
+            },
+            "Combined": {
+                "feature_count": 157,
+                "median_baseline_mae": 1.0692307692307692,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.052534188034188,
+                        "rmse": 1.3993787515584872,
+                        "within_one_level_percent": 76.15384615384615
+                    },
+                    "Random Forest": {
+                        "mae": 1.060783374033374,
+                        "rmse": 1.382433644217788,
+                        "within_one_level_percent": 76.15384615384615
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.1469553474180318,
+                        "rmse": 1.560214704531205,
+                        "within_one_level_percent": 71.53846153846153
+                    }
+                }
+            }
+        },
+        "best_combination": {
+            "feature_name": "Geometric only",
+            "algorithm_name": "Random Forest",
+            "mae": 1.0216118030118029,
+            "median_baseline_mae": 1.0692307692307692
+        }
+    },
+    "9": {
+        "samples": 75,
+        "subjects": 68,
+        "test_samples": 75,
+        "cross_validation": "5-fold GroupKFold",
+        "feature_comparison": {
+            "Geometric only": {
+                "feature_count": 21,
+                "median_baseline_mae": 2.06,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 2.1596251851851846,
+                        "rmse": 2.3582123730092657,
+                        "within_one_level_percent": 24.0
+                    },
+                    "Random Forest": {
+                        "mae": 2.131859911816578,
+                        "rmse": 2.333084373460341,
+                        "within_one_level_percent": 25.333333333333336
+                    },
+                    "Gradient Boosting": {
+                        "mae": 2.0890602085862366,
+                        "rmse": 2.4256119695476834,
+                        "within_one_level_percent": 34.66666666666667
+                    }
+                }
+            },
+            "Landmark coordinates only": {
+                "feature_count": 136,
+                "median_baseline_mae": 2.06,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 2.122288888888889,
+                        "rmse": 2.311998608974762,
+                        "within_one_level_percent": 24.0
+                    },
+                    "Random Forest": {
+                        "mae": 2.0941245165945164,
+                        "rmse": 2.2579854075694543,
+                        "within_one_level_percent": 20.0
+                    },
+                    "Gradient Boosting": {
+                        "mae": 2.1191571089931216,
+                        "rmse": 2.425445492266519,
+                        "within_one_level_percent": 32.0
+                    }
+                }
+            },
+            "Combined": {
+                "feature_count": 157,
+                "median_baseline_mae": 2.06,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 2.1446666666666667,
+                        "rmse": 2.339382098081253,
+                        "within_one_level_percent": 24.0
+                    },
+                    "Random Forest": {
+                        "mae": 2.1427716578483245,
+                        "rmse": 2.3068492184504756,
+                        "within_one_level_percent": 20.0
+                    },
+                    "Gradient Boosting": {
+                        "mae": 2.143759691474623,
+                        "rmse": 2.4300935821846306,
+                        "within_one_level_percent": 28.000000000000004
+                    }
+                }
+            }
+        },
+        "best_combination": {
+            "feature_name": "Geometric only",
+            "algorithm_name": "Gradient Boosting",
+            "mae": 2.0890602085862366,
+            "median_baseline_mae": 2.06
+        }
+    },
+    "5": {
+        "samples": 102,
+        "subjects": 80,
+        "test_samples": 102,
+        "cross_validation": "5-fold GroupKFold",
+        "feature_comparison": {
+            "Geometric only": {
+                "feature_count": 21,
+                "median_baseline_mae": 1.1666666666666667,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.2085648148148147,
+                        "rmse": 1.4710838975414233,
+                        "within_one_level_percent": 73.52941176470588
+                    },
+                    "Random Forest": {
+                        "mae": 1.243900161748201,
+                        "rmse": 1.5232858783081697,
+                        "within_one_level_percent": 70.58823529411765
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.1899524976684341,
+                        "rmse": 1.531696808184348,
+                        "within_one_level_percent": 74.50980392156863
+                    }
+                }
+            },
+            "Landmark coordinates only": {
+                "feature_count": 136,
+                "median_baseline_mae": 1.1666666666666667,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.2052342047930282,
+                        "rmse": 1.493292202454821,
+                        "within_one_level_percent": 71.56862745098039
+                    },
+                    "Random Forest": {
+                        "mae": 1.2039873294824277,
+                        "rmse": 1.496696519376764,
+                        "within_one_level_percent": 73.52941176470588
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.190470592129996,
+                        "rmse": 1.5390484646365463,
+                        "within_one_level_percent": 74.50980392156863
+                    }
+                }
+            },
+            "Combined": {
+                "feature_count": 157,
+                "median_baseline_mae": 1.1666666666666667,
+                "algorithms": {
+                    "Extra Trees": {
+                        "mae": 1.2078431372549019,
+                        "rmse": 1.4882875679840017,
+                        "within_one_level_percent": 71.56862745098039
+                    },
+                    "Random Forest": {
+                        "mae": 1.2128293868440927,
+                        "rmse": 1.504061868056933,
+                        "within_one_level_percent": 74.50980392156863
+                    },
+                    "Gradient Boosting": {
+                        "mae": 1.1709662877413598,
+                        "rmse": 1.534114741946667,
+                        "within_one_level_percent": 72.54901960784314
+                    }
+                }
+            }
+        },
+        "best_combination": {
+            "feature_name": "Combined",
+            "algorithm_name": "Gradient Boosting",
+            "mae": 1.1709662877413598,
+            "median_baseline_mae": 1.1666666666666667
+        }
+    }
+}

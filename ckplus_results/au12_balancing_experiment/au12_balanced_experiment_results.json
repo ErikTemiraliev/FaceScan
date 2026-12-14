@@ -1,0 +1,54 @@
+{
+    "experiment": "AU12 balanced sample-weight comparison",
+    "random_state": 42,
+    "test_size": 0.3,
+    "feature_range": [
+        136,
+        157
+    ],
+    "training_samples": 90,
+    "test_samples": 40,
+    "training_subjects": 68,
+    "test_subjects": 30,
+    "shared_subjects": 0,
+    "selected_model": "Gradient Boosting (unweighted)",
+    "cross_validation_results": {
+        "Gradient Boosting (unweighted)": {
+            "mae": 1.1288035093564832,
+            "rmse": 1.5107151006115453,
+            "within_one_level_percent": 72.22222222222221
+        },
+        "Random Forest (balanced)": {
+            "mae": 1.5192397703387606,
+            "rmse": 1.7132009620846733,
+            "within_one_level_percent": 51.11111111111111
+        },
+        "Extra Trees (balanced)": {
+            "mae": 1.3428070846634659,
+            "rmse": 1.523489169372129,
+            "within_one_level_percent": 65.55555555555556
+        }
+    },
+    "independent_test_results": {
+        "Gradient Boosting (unweighted)": {
+            "mae": 1.1161909066407367,
+            "rmse": 1.4893145699579555,
+            "within_one_level_percent": 77.5
+        },
+        "Random Forest (balanced)": {
+            "mae": 1.4503728004456122,
+            "rmse": 1.6563374939120703,
+            "within_one_level_percent": 52.5
+        },
+        "Extra Trees (balanced)": {
+            "mae": 1.3620798538867414,
+            "rmse": 1.5436503444916037,
+            "within_one_level_percent": 57.49999999999999
+        },
+        "Median baseline": {
+            "mae": 1.0,
+            "rmse": 1.7888543819998317,
+            "within_one_level_percent": 67.5
+        }
+    }
+}

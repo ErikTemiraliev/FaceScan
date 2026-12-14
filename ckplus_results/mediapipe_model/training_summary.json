@@ -1,0 +1,173 @@
+{
+  "label_files": 327,
+  "valid_samples": 327,
+  "feature_count": 157,
+  "subjects": 118,
+  "class_counts": {
+    "Anger": 45,
+    "Contempt": 18,
+    "Disgust": 59,
+    "Fear": 25,
+    "Happiness": 69,
+    "Sadness": 28,
+    "Surprise": 83
+  },
+  "skipped_count": 0,
+  "skipped_examples": [],
+  "best_params": {
+    "svc__C": 10,
+    "svc__gamma": 0.0005,
+    "svc__kernel": "rbf"
+  },
+  "grouped_search_macro_f1": 0.7204847780206077,
+  "grouped_oof_accuracy": 0.7951070336391437,
+  "grouped_oof_macro_f1": 0.7232303528759471,
+  "fold_scores": [
+    {
+      "fold": 1,
+      "accuracy": 0.7530864197530864,
+      "macro_f1": 0.6832844189842161
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.7875,
+      "macro_f1": 0.6873806887095925
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.8024691358024691,
+      "macro_f1": 0.730824612510659
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.8352941176470589,
+      "macro_f1": 0.7804493918779632
+    }
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n       Anger       0.66      0.56      0.60        45\n    Contempt       0.40      0.67      0.50        18\n     Disgust       0.85      0.76      0.80        59\n        Fear       0.71      0.68      0.69        25\n   Happiness       0.97      0.90      0.93        69\n     Sadness       0.50      0.61      0.55        28\n    Surprise       0.98      0.99      0.98        83\n\n    accuracy                           0.80       327\n   macro avg       0.72      0.74      0.72       327\nweighted avg       0.81      0.80      0.80       327\n",
+  "per_class": [
+    {
+      "emotion": "Anger",
+      "precision": 0.6578947368421053,
+      "recall": 0.5555555555555556,
+      "f1": 0.6024096385542169,
+      "support": 45
+    },
+    {
+      "emotion": "Contempt",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "f1": 0.5,
+      "support": 18
+    },
+    {
+      "emotion": "Disgust",
+      "precision": 0.8490566037735849,
+      "recall": 0.7627118644067796,
+      "f1": 0.8035714285714286,
+      "support": 59
+    },
+    {
+      "emotion": "Fear",
+      "precision": 0.7083333333333334,
+      "recall": 0.68,
+      "f1": 0.6938775510204082,
+      "support": 25
+    },
+    {
+      "emotion": "Happiness",
+      "precision": 0.96875,
+      "recall": 0.8985507246376812,
+      "f1": 0.9323308270676691,
+      "support": 69
+    },
+    {
+      "emotion": "Sadness",
+      "precision": 0.5,
+      "recall": 0.6071428571428571,
+      "f1": 0.5483870967741935,
+      "support": 28
+    },
+    {
+      "emotion": "Surprise",
+      "precision": 0.9761904761904762,
+      "recall": 0.9879518072289156,
+      "f1": 0.9820359281437125,
+      "support": 83
+    }
+  ],
+  "confusion_matrix": [
+    [
+      25,
+      5,
+      8,
+      0,
+      0,
+      7,
+      0
+    ],
+    [
+      1,
+      12,
+      0,
+      1,
+      0,
+      4,
+      0
+    ],
+    [
+      8,
+      1,
+      45,
+      1,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      17,
+      2,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      0,
+      4,
+      62,
+      0,
+      0
+    ],
+    [
+      4,
+      5,
+      0,
+      1,
+      0,
+      17,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      82
+    ]
+  ],
+  "emotion_order": [
+    "Anger",
+    "Contempt",
+    "Disgust",
+    "Fear",
+    "Happiness",
+    "Sadness",
+    "Surprise"
+  ]
+}

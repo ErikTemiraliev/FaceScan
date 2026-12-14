@@ -1,0 +1,17 @@
+Best model: Optimized SVM
+Accuracy: 0.8659
+Macro F1: 0.7949
+
+              precision    recall  f1-score   support
+
+       Anger       0.67      0.55      0.60        11
+    Contempt       0.75      0.75      0.75         4
+     Disgust       0.89      1.00      0.94        17
+        Fear       0.75      0.75      0.75         4
+   Happiness       1.00      0.95      0.97        19
+     Sadness       0.50      0.67      0.57         6
+    Surprise       1.00      0.95      0.98        21
+
+    accuracy                           0.87        82
+   macro avg       0.79      0.80      0.79        82
+weighted avg       0.87      0.87      0.87        82

@@ -1,0 +1,12 @@
+FINAL CK+ SVM MODEL
+Training samples: 327
+Features per sample: 157
+Unique subjects: 118
+Best parameters: {'svc__C': 100, 'svc__gamma': 0.0005, 'svc__kernel': 'rbf'}
+Best grouped CV macro F1: 0.8289
+Saved model: ckplus_results/final_model/final_ckplus_svm_model.joblib
+
+Independent nested subject-independent validation:
+Accuracy: 85.63%
+Macro F1: 0.8021
+Training on all 327 samples does not change these validation results.

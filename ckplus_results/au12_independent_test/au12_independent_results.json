@@ -1,0 +1,77 @@
+{
+    "evaluation": "Independent subject-level AU12 test",
+    "random_state": 42,
+    "test_size": 0.3,
+    "cross_validation": "5-fold GroupKFold on training subjects only",
+    "samples_total": 130,
+    "subjects_total": 98,
+    "training_samples": 90,
+    "testing_samples": 40,
+    "training_subjects": 68,
+    "testing_subjects": 30,
+    "shared_subjects": 0,
+    "selected_model": {
+        "feature_name": "Geometric only",
+        "algorithm_name": "Gradient Boosting",
+        "feature_start": 136,
+        "feature_end": 157,
+        "training_cv_mae": 1.018570078079385
+    },
+    "selection_results": {
+        "Geometric only + Extra Trees": {
+            "mae": 1.0311234567901233,
+            "rmse": 1.3708245987688759,
+            "within_one_level_percent": 80.0
+        },
+        "Geometric only + Random Forest": {
+            "mae": 1.0752515432098768,
+            "rmse": 1.3956995241480272,
+            "within_one_level_percent": 80.0
+        },
+        "Geometric only + Gradient Boosting": {
+            "mae": 1.018570078079385,
+            "rmse": 1.4817067974669627,
+            "within_one_level_percent": 78.88888888888889
+        },
+        "Landmark coordinates only + Extra Trees": {
+            "mae": 1.093253086419753,
+            "rmse": 1.4038184075581774,
+            "within_one_level_percent": 77.77777777777779
+        },
+        "Landmark coordinates only + Random Forest": {
+            "mae": 1.1631365667254554,
+            "rmse": 1.4352176223681257,
+            "within_one_level_percent": 74.44444444444444
+        },
+        "Landmark coordinates only + Gradient Boosting": {
+            "mae": 1.0727205309750585,
+            "rmse": 1.4947439049323465,
+            "within_one_level_percent": 76.66666666666667
+        },
+        "Combined + Extra Trees": {
+            "mae": 1.056104938271605,
+            "rmse": 1.3753081821984292,
+            "within_one_level_percent": 82.22222222222221
+        },
+        "Combined + Random Forest": {
+            "mae": 1.1280338624338624,
+            "rmse": 1.415910118512701,
+            "within_one_level_percent": 80.0
+        },
+        "Combined + Gradient Boosting": {
+            "mae": 1.0306263548718007,
+            "rmse": 1.4804158234366172,
+            "within_one_level_percent": 75.55555555555556
+        }
+    },
+    "independent_test": {
+        "mae": 1.0524186758377436,
+        "rmse": 1.4825186820393128,
+        "within_one_level_percent": 70.0
+    },
+    "median_baseline": {
+        "mae": 1.0,
+        "rmse": 1.7888543819998317,
+        "within_one_level_percent": 67.5
+    }
+}
